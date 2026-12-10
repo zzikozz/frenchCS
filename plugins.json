@@ -43,10 +43,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/CoflixIcon.png",
-        "fileHash": "sha256-af50db75ccb6c5cbb34d87c2faa7d991126f1911cd62305bb7eef4d09546f623",
+        "fileHash": "sha256-ddcd7e13812a6648930aedf353d09211c521e30ad84674e9b2b94fb6d3b0fd69",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 56066,
+        "fileSize": 56865,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -57,7 +57,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 16,
+        "version": 17,
         "internalName": "Coflix",
         "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
