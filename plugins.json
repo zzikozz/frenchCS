@@ -1,6 +1,6 @@
 [
     {
-        "iconUrl": "https://fs16.lol/favicon-96x96.png",
+        "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/FrenchStreamIcon.png",
         "fileHash": "sha256-c27040f2c6b5d068be512303e1a1ff2a9ede7e31e9c56afcfeb4730e090b5404",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
@@ -21,7 +21,7 @@
         "name": "FrenchStream"
     },
     {
-        "iconUrl": "https://flemmix.bio/templates/flemmixnew/images/favicon.png",
+        "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WiflixIcon.png",
         "fileHash": "sha256-2f5623365e704ae7572ad0eb96dd8dd5b21761bf41c3b71a0db698af317d1889",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
@@ -42,7 +42,7 @@
         "name": "Wiflix"
     },
     {
-        "iconUrl": "https://coflix.meme/wp-content/uploads/2022/10/cropped-coflix-180x180-1.png",
+        "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/CoflixIcon.png",
         "fileHash": "sha256-70e1f224e25247607ed8e6959f439354aa035581b52966a6db0835746ea750a5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
