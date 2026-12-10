@@ -1,54 +1,52 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=french-stream.ac&sz=%size%",
+        "iconUrl": "https://fs16.lol/favicon-96x96.png",
+        "fileHash": "sha256-6b85b649bce553a5993b1d3ee463f77aa2f1b3de972ccc0ee20ce2123d18f026",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-        "fileSize": 40009,
+        "fileSize": 38222,
         "status": 1,
         "language": "fr",
         "authors": [
-            "Sarlay",
-            "Eddy976",
-            "AirbnbEcoPlus",
-            "zzikozz"
+            "streamflix-reborn2"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Movie"
+            "Movie",
+            "TvSeries"
         ],
-        "version": 27,
-        "internalName": "FrenchStreamProvider",
-        "description": "FRENCH STREAM en plus d'\u00eatre un site efficace et plaisant dispose d'un contenu visuel diversifi\u00e9",
+        "version": 28,
+        "internalName": "FrenchStream",
+        "description": "FrenchStream (fs16.lol) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/FrenchStreamProvider.cs3",
-        "name": "FrenchStreamProvider"
+        "name": "FrenchStream"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=wiflix.al&sz=%size%",
+        "iconUrl": "https://flemmix.bio/templates/flemmixnew/images/favicon.png",
+        "fileHash": "sha256-2f5623365e704ae7572ad0eb96dd8dd5b21761bf41c3b71a0db698af317d1889",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-        "fileSize": 38648,
+        "fileSize": 57506,
         "status": 1,
         "language": "fr",
         "authors": [
-            "Eddy",
-            "zzikozz"
+            "streamflix-reborn2"
         ],
         "tvTypes": [
-            "TvSeries",
-            "Movie"
+            "Movie",
+            "TvSeries"
         ],
-        "version": 12,
-        "internalName": "WiflixProvider",
-        "description": "WIFLIX, le site gr\u00e2ce auquel vous allez pouvoir regarder vos films et s\u00e9ries pr\u00e9f\u00e9r\u00e9es",
+        "version": 13,
+        "internalName": "Wiflix",
+        "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WiflixProvider.cs3",
-        "name": "WiflixProvider"
+        "name": "Wiflix"
     },
     {
         "iconUrl": "https://www2.hds-streaming.to/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 11000,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "zzikozz"
@@ -63,104 +61,109 @@
         "name": "HDStoProvider"
     },
     {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://wookafr.org&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 38970,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 10,
-    "internalName": "WookaFRProvider",
-    "description": "WookaFR est le meilleur site de streaming gratuit. Regardez WookaFR pour voir vos films, séries, animés en illimités.",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WookaFRProvider.cs3",
-    "name": "WookaFRProvider"
-},{
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://seriecenter.live&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 48931,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 2,
-    "internalName": "SerieCenterProvider",
-    "description": "SerieCenter est le coin des films et séries en français par excellence avec une multitude d’avantages qu’offre notre plateforme intelligente de streaming ! Que ce soit en VF ou en VOSTFR, seriecenter.live est le meilleur site qui vous permet de regarder les films et les séries en streaming gratuitement. Des séries complètes, toutes les saisons, tous les épisodes, ainsi que les nouveaux films Box-Office, sont disponibles sur notre site, classé numéro 1 dans le streaming complet des séries et des films.",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SerieCenterProvider.cs3",
-    "name": "SerieCenterProvider"
-},{
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dulourd.uno&sz=%size%",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 25400 ,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries"
-    ],
-    "version": 2,
-    "internalName": "DuLourdProvider",
-    "description": "Séries en Streaming Complete en Français Gratuitement",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/DuLourdProvider.cs3",
-    "name": "DuLourdProvider"
-},{
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdss.art/&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 30733,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "Movie",
-        "TvSeries"
-    ],
-    "version": 3,
-    "internalName": "HdssProvider",
-    "description": "Hdss Film Streaming - Nº1, Meilleur site pour regarder les derniers films et series en streaming VF HD, Complet et en français",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/HdssProvider.cs3",
-    "name": "HdssProvider"
-},{
-    "iconUrl": "https://www.google.com/s2/favicons?domain=buzzmonclick.to/&sz=%size%",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 26591,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries"
-    ],
-    "version": 3,
-    "internalName": "BuzzMonclickProvider",
-    "description": "BuzzMonclick: Le Monde du Replay, voir et revoir vos émissions préférées.",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/BuzzMonclick.cs3",
-    "name": "BuzzMonclickProvider"
-},{
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://wookafr.org&sz=128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 38970,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 10,
+        "internalName": "WookaFRProvider",
+        "description": "WookaFR est le meilleur site de streaming gratuit. Regardez WookaFR pour voir vos films, s\u00e9ries, anim\u00e9s en illimit\u00e9s.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WookaFRProvider.cs3",
+        "name": "WookaFRProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://seriecenter.live&sz=128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 48931,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 2,
+        "internalName": "SerieCenterProvider",
+        "description": "SerieCenter est le coin des films et s\u00e9ries en fran\u00e7ais par excellence avec une multitude d\u2019avantages qu\u2019offre notre plateforme intelligente de streaming ! Que ce soit en VF ou en VOSTFR, seriecenter.live est le meilleur site qui vous permet de regarder les films et les s\u00e9ries en streaming gratuitement. Des s\u00e9ries compl\u00e8tes, toutes les saisons, tous les \u00e9pisodes, ainsi que les nouveaux films Box-Office, sont disponibles sur notre site, class\u00e9 num\u00e9ro 1 dans le streaming complet des s\u00e9ries et des films.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SerieCenterProvider.cs3",
+        "name": "SerieCenterProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dulourd.uno&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 25400,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "DuLourdProvider",
+        "description": "S\u00e9ries en Streaming Complete en Fran\u00e7ais Gratuitement",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/DuLourdProvider.cs3",
+        "name": "DuLourdProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdss.art/&sz=128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 30733,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "HdssProvider",
+        "description": "Hdss Film Streaming - N\u00ba1, Meilleur site pour regarder les derniers films et series en streaming VF HD, Complet et en fran\u00e7ais",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/HdssProvider.cs3",
+        "name": "HdssProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=buzzmonclick.to/&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 26591,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "BuzzMonclickProvider",
+        "description": "BuzzMonclick: Le Monde du Replay, voir et revoir vos \u00e9missions pr\u00e9f\u00e9r\u00e9es.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/BuzzMonclick.cs3",
+        "name": "BuzzMonclickProvider"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=gogoflix.pro/&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 49349,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "zzikozz"
@@ -171,15 +174,16 @@
         ],
         "version": 5,
         "internalName": "GogoflixProvider",
-        "description": "Gogoflix : Plateforme Films & Series tv Streaming En Full HD <br> Regarder les meilleurs programmes, films streaming, séries en streaming gratuit en 1080p , 4K Sans Publicite sur notre plateforme de streaming.",
+        "description": "Gogoflix : Plateforme Films & Series tv Streaming En Full HD <br> Regarder les meilleurs programmes, films streaming, s\u00e9ries en streaming gratuit en 1080p , 4K Sans Publicite sur notre plateforme de streaming.",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/GogoflixProvider.cs3",
         "name": "GogoflixProvider"
-    },{
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=vostfree.ws&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 35472,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "Eddy",
@@ -194,52 +198,54 @@
         "description": " Ce site est certainement l\u2019un des meilleurs sites permettant de regarder des animes en ligne et gratuitement. Il vous propose la version \u00ab VF \u00bb version fran\u00e7aise et la \u00ab VOSTFR \u00bb version originale Sous-titr\u00e9e en Fran\u00e7ais.",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/VostfreeProvider.cs3",
         "name": "VostfreeProvider"
-    },{
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://sadisflix.cyou&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 35697,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "TvSeries",
-        "Movie"
-    ],
-    "version": 5,
-    "internalName": "SadisflixProvider",
-    "description": "Site de Streaming 100% Gratuit et Français. Découvrez notre catalogue exclusif de Films et Séries en qualité HD. Rejoignez notre communauté pour profiter d'un divertissement illimité et d'une expérience de streaming VF et VOSTFR de qualité.",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SadisflixProvider.cs3",
-    "name": "SadisflixProvider"
-},{
-    "iconUrl": "https://senpai-stream.net/favicon/favicon-32x32.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/zzikozz/frenchCS",
-    "fileSize": 27212,
-    "status": 1,
-    "language": "fr",
-    "authors": [
-        "zzikozz"
-    ],
-    "tvTypes": [
-        "Movie",
-        "TvSeries",
-        "Anime"
-    ],
-    "version": 5,
-    "internalName": "SenpaiStreamProvider",
-    "description": "Senpai-Stream est une plateforme qui vous permet d'explorez du divertissement en streaming sans interruption publicitaire. Bénéficiez d'une grande sélection de films, séries, animés avec une lecture fluide et sans interruption.",
-    "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SenpaiStreamProvider.cs3",
-    "name": "Senpai-Stream"
-},
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=https://sadisflix.cyou&sz=128",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 35697,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "SadisflixProvider",
+        "description": "Site de Streaming 100% Gratuit et Fran\u00e7ais. D\u00e9couvrez notre catalogue exclusif de Films et S\u00e9ries en qualit\u00e9 HD. Rejoignez notre communaut\u00e9 pour profiter d'un divertissement illimit\u00e9 et d'une exp\u00e9rience de streaming VF et VOSTFR de qualit\u00e9.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SadisflixProvider.cs3",
+        "name": "SadisflixProvider"
+    },
+    {
+        "iconUrl": "https://senpai-stream.net/favicon/favicon-32x32.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 27212,
+        "status": 0,
+        "language": "fr",
+        "authors": [
+            "zzikozz"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 5,
+        "internalName": "SenpaiStreamProvider",
+        "description": "Senpai-Stream est une plateforme qui vous permet d'explorez du divertissement en streaming sans interruption publicitaire. B\u00e9n\u00e9ficiez d'une grande s\u00e9lection de films, s\u00e9ries, anim\u00e9s avec une lecture fluide et sans interruption.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/SenpaiStreamProvider.cs3",
+        "name": "Senpai-Stream"
+    },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://1jour1film22.online&sz=256",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 52023,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "Ayza",
@@ -260,7 +266,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 0,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "zzikozz"
@@ -271,7 +277,7 @@
         ],
         "version": 1,
         "internalName": "WookaAPP",
-        "description": "WookaFR ▷ Voir Films en Streaming HD 1080p ✔\uFE0F",
+        "description": "WookaFR \u25b7 Voir Films en Streaming HD 1080p \u2714\ufe0f",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WookaFRappProvider.cs3",
         "name": "WookaFR.app"
     },
@@ -280,7 +286,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/frenchCS",
         "fileSize": 185687,
-        "status": 1,
+        "status": 0,
         "language": "fr",
         "authors": [
             "ayza",
@@ -293,8 +299,30 @@
         ],
         "version": 16,
         "internalName": "FStreamzzProvider",
-        "description": "FStreamzz extension en français de cloudstream.",
+        "description": "FStreamzz extension en fran\u00e7ais de cloudstream.",
         "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/FStreamzzProvider.cs3",
         "name": "FStreamzz"
+    },
+    {
+        "iconUrl": "https://coflix.meme/wp-content/uploads/2022/10/cropped-coflix-180x180-1.png",
+        "fileHash": "sha256-70e1f224e25247607ed8e6959f439354aa035581b52966a6db0835746ea750a5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/frenchCS",
+        "fileSize": 55818,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "streamflix-reborn2"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 15,
+        "internalName": "Coflix",
+        "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
+        "url": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/CoflixProvider.cs3",
+        "name": "Coflix"
     }
 ]
