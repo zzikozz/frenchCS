@@ -62,5 +62,25 @@
         "description": "Coflix (coflix.meme) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/CoflixProvider.cs3",
         "name": "Coflix"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/KidrazIcon.png",
+        "fileHash": "sha256-a0fba86681dbb2b715ba439fc5e0b1744e5a13334848186842b605e6f8650b8c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/zzikozz/test",
+        "fileSize": 26821,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "streamflix-reborn2"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "Kidraz",
+        "description": "Kidraz (zagziv.com) : films en streaming VF/VOSTFR. CloudStream extension.",
+        "url": "https://github.com/zzikozz/test/raw/refs/heads/main/KidrazProvider.cs3",
+        "name": "Kidraz"
     }
 ]
