@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/WiflixIcon.png",
-        "fileHash": "sha256-3dc8db259c833c5944723b9d8b3ab83f59d214cabee6e0c647f50f9915c9a30b",
+        "fileHash": "sha256-6b6112c661e9b221421428a5d9186590df3239844248a460a0b240752319f22a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 58155,
+        "fileSize": 58874,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 16,
+        "version": 17,
         "internalName": "Wiflix",
         "description": "Wiflix (flemmix.bio) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/WiflixProvider.cs3",
