@@ -65,10 +65,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/KidrazIcon.png",
-        "fileHash": "sha256-83954c4508f79919f211655755708259baaad237afc1154d492323dbbf610bf5",
+        "fileHash": "sha256-87d5d15b9cc9ec7862f8078ae52226acbc0baf2c675fe8328e1009deafd296fd",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 29519,
+        "fileSize": 31222,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -77,7 +77,7 @@
         "tvTypes": [
             "Movie"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "Kidraz",
         "description": "Kidraz (zagziv.com) : films en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/KidrazProvider.cs3",
