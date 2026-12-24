@@ -85,10 +85,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/UnJourUnFilmIcon.jpg",
-        "fileHash": "sha256-daa4d776d68ddbcbcf538c57ef2b0ec574c859f55ff01a5640dc187dd1826a0d",
+        "fileHash": "sha256-b60808410d61441ef51d5bb6159222da1efd7b5410932face4dbcc6053108336",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 70220,
+        "fileSize": 70070,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -98,7 +98,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "UnJourUnFilm",
         "description": "1jour1film (1jour1film1226.cfd) : films et s\u00c3\u00a9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/1jour1film.cs3",
