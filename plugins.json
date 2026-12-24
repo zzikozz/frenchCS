@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://raw.githubusercontent.com/zzikozz/frenchCS/refs/heads/builds/FrenchStreamIcon.png",
-        "fileHash": "sha256-28ba28b1a7100f74ff816da41a912d5edff3e4656a7f4290accba1dd24cb99a2",
+        "fileHash": "sha256-576c0371792b85d9932803f83f71f7742508ca4e4040ca29362605218f264672",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/zzikozz/test",
-        "fileSize": 47572,
+        "fileSize": 47644,
         "status": 1,
         "language": "fr",
         "authors": [
@@ -14,9 +14,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 31,
+        "version": 32,
         "internalName": "FrenchStream",
-        "description": "FrenchStream (fs16.lol) : films & s\u00e9ries en streaming VF/VOSTFR. CloudStream extension.",
+        "description": "FrenchStream (fs16.lol) : films & s\u00c3\u00a9ries en streaming VF/VOSTFR. CloudStream extension.",
         "url": "https://github.com/zzikozz/test/raw/refs/heads/main/FrenchStreamProvider.cs3",
         "name": "FrenchStream"
     },
